@@ -1,5 +1,12 @@
 # ebs-reducer
 
+
+![License](https://img.shields.io/badge/License-MIT-green)
+![Bash](https://img.shields.io/badge/Bash-Script-121011?logo=gnubash&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-Automation-EE0000?logo=ansible&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-EBS-FF9900?logo=amazonaws&logoColor=white)
+![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20EC2-blue)
+
 Tools for reducing (shrinking) AWS EBS volumes on Linux and Windows EC2 instances — with minimal downtime.
 
 > AWS lets you grow EBS volumes in seconds. Shrinking them requires migrating data to a new, smaller volume. These scripts automate that process safely, with only a brief service restart as actual downtime.
